@@ -1,0 +1,105 @@
+// /app/auth/page.module.scss
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  font-family: var(--font-inter), sans-serif;
+
+  @media (max-width: 768px) {
+    padding: 1rem;
+  }
+}
+.divider {
+  opacity: 0.6;
+  @media (max-width: 480px) {
+    display: none;
+  }
+}
+
+.section {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  background: white;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    max-width: 400px;
+    min-height: auto;
+  }
+}
+
+.loginImage {
+  flex: 1;
+  position: relative;
+  min-height: 500px;
+  padding: 3rem;
+
+  @media (max-width: 768px) {
+    display: none;
+    min-height: 250px;
+    flex: none;
+  }
+}
+
+.ImageItself {
+  object-fit: cover;
+  object-position: center;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 3rem 2rem;
+
+  @media (max-width: 768px) {
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+  }
+}
+.loginForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: var(--font-inter), var(--font-primary), sans-serif;
+  direction: rtl;
+
+  @media (max-width: 768px) {
+    font-size: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+}

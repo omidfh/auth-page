@@ -1,0 +1,140 @@
+/* app/globals.css */
+:root {
+  --font-english: var(--font-inter);
+  --font-persian: var(--font-noto-arabic);
+  --font-primary: var(--font-inter);
+}
+html {
+  font-family: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  line-height: 1.6;
+}
+
+/* Utility classes for different languages */
+.font-persian {
+  font-family: var(--font-persian), var(--font-inter), sans-serif;
+}
+
+.font-english {
+  font-family: var(--font-english), sans-serif;
+}
+
+/* RTL support */
+.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #7adaa58d, #239ca781);
+  color: #000;
+}
+
+.not-found-title {
+  font-size: 5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.not-found-subtitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.not-found-text {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.not-found-button {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background-color: #fff;
+  color: #12585e;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.not-found-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* error.css */
+
+.error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.error-box {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.error-box h1 {
+  font-size: 6rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 0.1em;
+}
+
+.error-box .title {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  font-weight: 300;
+}
+
+.error-box .subtitle {
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+}
+
+.error-box .home-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.error-box .home-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

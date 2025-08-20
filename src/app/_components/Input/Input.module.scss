@@ -1,0 +1,105 @@
+// /app/_components/Input/Input.module.scss
+.inputContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 1.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  font-family: var(--font-persian), var(--font-primary), sans-serif;
+
+  &::placeholder {
+    color: #888;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: #4f46e5;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+    transform: translateY(-1px);
+  }
+
+  &:hover:not(:focus) {
+    background-color: white;
+    transform: translateY(-1px);
+  }
+
+  &.error {
+    border-color: #ef4444;
+    &:focus {
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+    }
+  }
+
+  // Remove number input arrows/spinners - Complete solution
+  &[type="number"] {
+    -webkit-appearance: none;
+    -moz-appearance: textfield;
+    appearance: none;
+
+    // WebKit browsers (Chrome, Safari, Edge)
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+      display: none;
+    }
+
+    // Firefox
+    &::-moz-appearance {
+      display: textfield;
+    }
+
+    // Remove default styling in Firefox
+    &::-moz-number-wrapper {
+      display: none;
+    }
+
+    &::-moz-number-text {
+      display: none;
+    }
+
+    &::-moz-number-spin-box {
+      display: none;
+    }
+
+    &::-moz-number-spin-up,
+    &::-moz-number-spin-down {
+      display: none;
+    }
+  }
+
+  // For all browsers - additional reset
+  &::-webkit-appearance {
+    display: none;
+  }
+
+  &::-moz-appearance {
+    display: textfield;
+  }
+}
+
+.errorMessage {
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  text-align: left;
+  font-weight: 500;
+
+  &::before {
+    content: "⚠ ";
+    margin-left: 0.25rem;
+  }
+}
